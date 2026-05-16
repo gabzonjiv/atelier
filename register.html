@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Регистрация — Ателье Элегант</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">✦ ЭЛЕГАНТ</a>
+  <div class="nav-user">
+    <a href="login.html" style="color:#aaa;text-decoration:none;font-size:13px;">Уже есть аккаунт?</a>
+  </div>
+</header>
+
+<div class="auth-page">
+  <div class="auth-left">
+    <h2>Добро пожаловать</h2>
+    <p>Индивидуальный пошив<br>и ремонт одежды<br>с 1995 года</p>
+  </div>
+  <div class="auth-right">
+    <div class="auth-form">
+      <h3>Регистрация</h3>
+
+      <div class="field">
+        <label>ФИО</label>
+        <input type="text" id="fio" placeholder="Иванова Мария Петровна">
+        <span class="err" id="err-fio"></span>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label>Логин</label>
+          <input type="text" id="login" placeholder="Минимум 6 символов">
+          <span class="err" id="err-login"></span>
+        </div>
+        <div class="field">
+          <label>Телефон</label>
+          <input type="text" id="phone" placeholder="+7(XXX)XXX-XX-XX">
+          <span class="err" id="err-phone"></span>
+        </div>
+      </div>
+      <div class="field">
+        <label>Email</label>
+        <input type="text" id="email" placeholder="example@mail.ru">
+        <span class="err" id="err-email"></span>
+      </div>
+      <div class="field">
+        <label>Пароль</label>
+        <div class="pass-wrap">
+          <input type="password" id="password" placeholder="Мин. 8 символов, буква + цифра">
+          <span class="toggle-pass" id="toggle-pass" onclick="togglePass()">Показать</span>
+        </div>
+        <span class="err" id="err-password"></span>
+      </div>
+
+      <div class="err-box" id="err-general"></div>
+      <button class="btn-primary" onclick="register()">Создать аккаунт</button>
+      <div class="auth-link">Уже зарегистрированы? <a href="login.html">Войти</a></div>
+    </div>
+  </div>
+</div>
+<script src="js/register.js"></script>
+</body>
+</html>

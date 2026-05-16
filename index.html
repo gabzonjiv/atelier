@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Услуги — Ателье Элегант</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">✦ ЭЛЕГАНТ</a>
+  <div class="nav-links">
+    <a href="appointment.html">Записаться</a>
+    <a href="myappointments.html">Мои записи</a>
+    <a href="admin.html" id="admin-link" style="display:none;">Админ</a>
+  </div>
+  <div class="nav-user">
+    <span id="user-info"></span>
+    <button class="btn-exit" onclick="logout()">Выйти</button>
+  </div>
+</header>
+
+<!-- HERO СО СЛАЙДЕРОМ -->
+<div class="hero">
+  <h1>Ателье Элегант</h1>
+  <p>Индивидуальный пошив · Ремонт одежды · С 1995 года</p>
+  <div class="slides-wrap">
+    <div class="slide active"><span class="slide-icon">👗</span><span>Пошив платьев на заказ</span></div>
+    <div class="slide"><span class="slide-icon">🧵</span><span>Ремонт любой сложности</span></div>
+    <div class="slide"><span class="slide-icon">✂️</span><span>Подгонка по фигуре</span></div>
+    <div class="slide"><span class="slide-icon">⭐</span><span>Более 1000 довольных клиентов</span></div>
+  </div>
+  <div class="dots">
+    <span class="dot active" onclick="goSlide(0)"></span>
+    <span class="dot" onclick="goSlide(1)"></span>
+    <span class="dot" onclick="goSlide(2)"></span>
+    <span class="dot" onclick="goSlide(3)"></span>
+  </div>
+</div>
+
+<!-- ФИЛЬТРЫ -->
+<div class="filter-bar">
+  <input type="text" id="search" placeholder="Поиск услуги..." oninput="loadServices()">
+  <select id="cat-filter" onchange="loadServices()">
+    <option value="">Все категории</option>
+    <option value="Пошив">Пошив</option>
+    <option value="Ремонт">Ремонт</option>
+  </select>
+</div>
+
+<div class="services-grid" id="catalog"></div>
+<script src="js/index.js"></script>
+</body>
+</html>
